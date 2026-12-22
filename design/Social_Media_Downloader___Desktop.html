@@ -1,0 +1,747 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Downloader — LinkDrop</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9095a3558367773c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#855300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA619',
+        'light-on-secondary-container': '#2A1700',
+        'light-tertiary': '#7F2500',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A73400',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#EDEDF9',
+        'light-surface-container-high': '#E8E7F3',
+        'light-surface-container-highest': '#E2E1ED',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB95F',
+        'dark-on-secondary': '#472A00',
+        'dark-secondary-container': '#EE9800',
+        'dark-on-secondary-container': '#2A1700',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#A73400',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'marquee-scroll': '28000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'marquee-scroll': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'marquee-scroll': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes marquee-scroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marquee-scroll 32s linear infinite;
+    }
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body transition-colors duration-state-change ease-state-change">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-30 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-3 flex items-center justify-between gap-gutter-md">
+      <a href="#top" class="flex items-center gap-gutter-sm text-light-on-surface dark:text-dark-on-surface">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">download_for_offline</span>
+        </span>
+        <span class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">LinkDrop</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#platforms" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Platforms</a>
+        <a href="#json-shape" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">One JSON Shape</a>
+        <a href="#workflow" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">How It Works</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Switch to dark theme" class="inline-flex items-center justify-center gap-gutter-xs px-3 h-10 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+          <span id="theme-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+          <span id="theme-label" class="font-label text-label-sm" data-design-text-token="label-sm">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section: Split 2-Column on Desktop/Laptop, Stacked on Tablet/Mobile -->
+    <section class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl lg:py-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Column: Copy + URL Extractor -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-xs self-start px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">bolt</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Videos, Short Videos, Carousels &amp; Photos</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">Social Media Downloader</h1>
+            <p class="font-title text-title-lg text-light-primary dark:text-dark-primary text-pretty" data-design-text-token="title-lg">
+              Instagram, TikTok, Facebook, X (Twitter), Pinterest, RuTube, Likee - one endpoint for every link
+            </p>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">Send a public link, get a direct download link to the video or photo in <code class="font-mono text-mono-md px-1.5 py-0.5 rounded-sm bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface">download_url</code>. One JSON shape for every platform.</p>
+          </div>
+
+          <!-- URL Extractor Form -->
+          <form id="extractor-form" class="p-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Public post, reel, pin, or video URL</span>
+              <div class="flex flex-col sm:flex-row gap-gutter-sm">
+                <div class="relative flex items-center flex-1">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant pointer-events-none">link</span>
+                  <input id="media-url-input" type="url" value="https://www.tiktok.com/@roastcraft/video/7428194021" placeholder="Paste Instagram, TikTok, Facebook, X, Pinterest, RuTube, or Likee link..." inputmode="url" class="w-full pl-10 pr-4 py-3 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-lowest text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant font-mono text-mono-md focus:border-light-primary dark:focus:border-dark-primary focus:ring-2 focus:ring-light-primary/20 dark:focus:ring-dark-primary/20 focus:outline-none">
+                </div>
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+                  <span data-design-text-token="label-lg">Fetch Media</span>
+                </button>
+              </div>
+            </label>
+
+            <!-- Quick Platform Sample Chips -->
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Try a sample link by platform:</span>
+              <div class="flex flex-wrap gap-gutter-xs" role="group" aria-label="Sample platform links">
+                <button type="button" data-sample="tiktok" class="sample-pill px-3 py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm transition-colors duration-state-change">TikTok</button>
+                <button type="button" data-sample="instagram" class="sample-pill px-3 py-1 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">Instagram</button>
+                <button type="button" data-sample="facebook" class="sample-pill px-3 py-1 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">Facebook</button>
+                <button type="button" data-sample="x" class="sample-pill px-3 py-1 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">X (Twitter)</button>
+                <button type="button" data-sample="pinterest" class="sample-pill px-3 py-1 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">Pinterest</button>
+                <button type="button" data-sample="rutube" class="sample-pill px-3 py-1 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">RuTube</button>
+                <button type="button" data-sample="likee" class="sample-pill px-3 py-1 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-sm hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">Likee</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Column: Live Media Preview & JSON Response -->
+        <div class="lg:col-span-6">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-md">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span id="preview-platform-badge" class="px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">TikTok · No Watermark</span>
+                <span id="preview-format-badge" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">1080×1920 MP4</span>
+              </div>
+
+              <!-- Tabs to switch Media vs JSON -->
+              <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+                <div role="tablist" aria-label="Result view" class="inline-flex p-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant">
+                  <button role="tab" id="tab-media" aria-selected="true" aria-controls="panel-media" tabindex="0" class="px-3 py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-sm transition-colors duration-state-change">
+                    <span data-design-text-token="label-sm">Media</span>
+                  </button>
+                  <button role="tab" id="tab-json" aria-selected="false" aria-controls="panel-json" tabindex="-1" class="px-3 py-1 rounded-full text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm transition-colors duration-state-change hover:text-light-on-surface dark:hover:text-dark-on-surface">
+                    <span data-design-text-token="label-sm">JSON</span>
+                  </button>
+                </div>
+              </div>
+            </header>
+
+            <!-- Panel 1: Media Preview -->
+            <div id="panel-media" role="tabpanel" aria-labelledby="tab-media" tabindex="0" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                <div class="sm:col-span-5">
+                  <img id="preview-thumb" src="https://lh3.googleusercontent.com/aida/ALJJyrC_E09SEnki270J_zAtkDuR0TUeKD-v5oArzzK_LWMGjY_t1Ie702THIxZVZD4AqCrjiMasm4V0moaLh_LJnhbc1ZhjkdVKI313pmPrYEt3pPszQ1y1VEupkpyrgGPU_GSRXsaOJ7MQYCDCXztYHocvlExvrH7lP76FHRYhmne-W7vJo5Wupt3JCRBNyxhOel21SROIggAH-H5lRXFZ4fFP4m51p39y75aDeaQY6qXcXTd1co8" alt="Extracted short video thumbnail preview" class="w-full h-48 object-cover rounded" data-stitch-original-src="298331ec8c6c7050===../../images/reel_preview.jpg">
+                </div>
+                <div class="sm:col-span-7 flex flex-col gap-gutter-sm">
+                  <h2 id="preview-title" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Morning Pour — Latte Art Short</h2>
+                  <p id="preview-meta" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">Direct video stream without watermark, plus original audio track in music_url.</p>
+                  <div class="p-2.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant">
+                    <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">download_url</p>
+                    <p id="preview-url" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary break-all" data-design-text-token="mono-sm">https://cdn.linkdrop.io/dl/tt_7428194021_hd.mp4</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: JSON Payload -->
+            <div id="panel-json" role="tabpanel" aria-labelledby="tab-json" tabindex="0" hidden class="flex flex-col gap-gutter-sm">
+              <pre id="json-output" class="p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface overflow-x-auto">{
+  &#34;status&#34;: &#34;ok&#34;,
+  &#34;platform&#34;: &#34;tiktok&#34;,
+  &#34;media_type&#34;: &#34;video&#34;,
+  &#34;watermark&#34;: false,
+  &#34;download_url&#34;: &#34;https://cdn.linkdrop.io/dl/tt_7428194021_hd.mp4&#34;,
+  &#34;music_url&#34;: &#34;https://cdn.linkdrop.io/dl/tt_7428194021_audio.mp3&#34;,
+  &#34;format&#34;: &#34;mp4&#34;
+}</pre>
+            </div>
+
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-sm pt-2 border-t border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <a id="primary-dl-btn" href="#download" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container dark:hover:text-dark-on-primary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                  <span id="primary-dl-label" data-design-text-token="label-lg">Download MP4</span>
+                </a>
+                <a id="audio-dl-btn" href="#download-audio" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-high text-light-on-surface dark:text-dark-on-surface font-label text-label-lg transition-colors duration-state-change hover:border-light-primary dark:hover:border-dark-primary">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+                  <span data-design-text-token="label-lg">Download music_url</span>
+                </a>
+              </div>
+              <button id="copy-json-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-3 py-2 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-sm hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container-high">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span id="copy-json-label" data-design-text-token="label-sm">Copy JSON</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Auto-Scrolling Running Text Marquee -->
+    <section aria-label="Supported formats ticker" class="border-y border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low overflow-hidden py-3 marquee-wrapper">
+      <div class="marquee-track flex items-center gap-gutter-xl">
+        <div class="flex items-center gap-gutter-xl shrink-0">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">photo_library</span> Instagram: posts, reels, carousels, stories, highlights</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">movie</span> TikTok: videos without watermark, photo posts, sound in music_url</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">smart_display</span> Facebook: videos, reels, fb.watch</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">gif_box</span> X (Twitter): videos, GIFs, photos</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">push_pin</span> Pinterest: pins, video &amp; idea pins, pin.it</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">stream</span> RuTube: HLS .m3u8 playlist, not MP4</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary" aria-hidden="true">share</span> Likee: share links /v/CODE</span>
+        </div>
+        <div class="flex items-center gap-gutter-xl shrink-0" aria-hidden="true">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary">photo_library</span> Instagram: posts, reels, carousels, stories, highlights</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary">movie</span> TikTok: videos without watermark, photo posts, sound in music_url</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary">smart_display</span> Facebook: videos, reels, fb.watch</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary">gif_box</span> X (Twitter): videos, GIFs, photos</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary">push_pin</span> Pinterest: pins, video &amp; idea pins, pin.it</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary">stream</span> RuTube: HLS .m3u8 playlist, not MP4</span>
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface dark:text-dark-on-surface"><span class="material-symbols-outlined text-light-primary dark:text-dark-primary">share</span> Likee: share links /v/CODE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported Platforms Grid -->
+    <section id="platforms" class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs max-w-2xl">
+        <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Supported Platforms &amp; Media Types</h2>
+        <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-lg">Every platform resolves through the same endpoint and returns direct media links for videos, short clips, and photos.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md items-stretch">
+        <!-- Instagram -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Instagram</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Video + Photo</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">posts, reels, carousels, stories, highlights</p>
+        </article>
+
+        <!-- TikTok -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">TikTok</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">No Watermark</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">videos without watermark, photo posts, sound in <code class="font-mono text-mono-sm">music_url</code></p>
+        </article>
+
+        <!-- Facebook -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Facebook</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">HD MP4</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">videos, reels, <code class="font-mono text-mono-sm">fb.watch</code></p>
+        </article>
+
+        <!-- X (Twitter) -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">X (Twitter)</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Video + GIF</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">videos, GIFs, photos</p>
+        </article>
+
+        <!-- Pinterest -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Pinterest</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Pins + Video</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">pins, video and idea pins, <code class="font-mono text-mono-sm">pin.it</code></p>
+        </article>
+
+        <!-- RuTube -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">RuTube</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">HLS .m3u8</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">HLS <code class="font-mono text-mono-sm">.m3u8</code> playlist, not MP4</p>
+        </article>
+
+        <!-- Likee (Full-width spanning banner on desktop/tablet so grid ends cleanly) -->
+        <article class="md:col-span-2 lg:col-span-3 p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Likee</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Short Video</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">share links <code class="font-mono text-mono-sm">/v/CODE</code> — resolved to a direct <code class="font-mono text-mono-sm">download_url</code> in the same unified response.</p>
+          </div>
+          <button type="button" data-sample="likee" class="sample-pill self-start sm:self-center px-gutter-md py-2 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container dark:hover:bg-dark-primary-container">Test Likee Link</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- One JSON Shape & Workflow -->
+    <section id="json-shape" class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low py-section">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div id="workflow" class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">One JSON shape for every platform</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-lg">No platform-specific parsers needed. Send any supported public URL and read <code class="font-mono text-mono-md">download_url</code> immediately.</p>
+          <ul class="flex flex-col gap-gutter-sm">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">Direct video &amp; photo links in <code class="font-mono text-mono-sm">download_url</code></span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">TikTok soundtracks separated cleanly in <code class="font-mono text-mono-sm">music_url</code></span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="body-md">RuTube streams returned as HLS <code class="font-mono text-mono-sm">.m3u8</code> playlists</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="p-gutter-lg rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container">
+            <div class="flex items-center justify-between gap-gutter-sm pb-3 mb-3 border-b border-light-outline-variant dark:border-dark-outline-variant">
+              <span class="font-mono text-mono-sm text-light-primary dark:text-dark-primary" data-design-text-token="mono-sm">POST /v1/media/resolve</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-success text-on-success font-label text-label-sm" data-design-text-token="label-sm">200 OK</span>
+            </div>
+            <pre class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface overflow-x-auto">{
+  &#34;status&#34;: &#34;ok&#34;,
+  &#34;platform&#34;: &#34;instagram&#34;,
+  &#34;media_type&#34;: &#34;carousel&#34;,
+  &#34;download_url&#34;: &#34;https://cdn.linkdrop.io/dl/ig_reel_C8x9.mp4&#34;,
+  &#34;items&#34;: [
+    { &#34;type&#34;: &#34;video&#34;, &#34;download_url&#34;: &#34;https://cdn.linkdrop.io/dl/ig_1.mp4&#34; },
+    { &#34;type&#34;: &#34;photo&#34;, &#34;download_url&#34;: &#34;https://cdn.linkdrop.io/dl/ig_2.jpg&#34; }
+  ]
+}</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low py-gutter-lg">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">LinkDrop · Social Media Downloader for videos, short videos, and photos.</p>
+      <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Instagram · TikTok · Facebook · X · Pinterest · RuTube · Likee</p>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="298331ec8c6c7050===../../images/reel_preview.jpg|||0c2f2f6edf73f4e0===../../images/photo_preview.jpg|||298331ec8c6c7050===../../images/reel_preview.jpg|||0c2f2f6edf73f4e0===../../images/photo_preview.jpg|||0c2f2f6edf73f4e0===../../images/photo_preview.jpg|||298331ec8c6c7050===../../images/reel_preview.jpg|||298331ec8c6c7050===../../images/reel_preview.jpg">
+    (function () {
+      var samples = {
+        tiktok: {
+          url: "https://www.tiktok.com/@roastcraft/video/7428194021",
+          badge: "TikTok · No Watermark",
+          format: "1080×1920 MP4",
+          title: "Morning Pour — Latte Art Short",
+          meta: "Videos without watermark, photo posts, sound in music_url.",
+          thumb: "https://lh3.googleusercontent.com/aida/ALJJyrC_E09SEnki270J_zAtkDuR0TUeKD-v5oArzzK_LWMGjY_t1Ie702THIxZVZD4AqCrjiMasm4V0moaLh_LJnhbc1ZhjkdVKI313pmPrYEt3pPszQ1y1VEupkpyrgGPU_GSRXsaOJ7MQYCDCXztYHocvlExvrH7lP76FHRYhmne-W7vJo5Wupt3JCRBNyxhOel21SROIggAH-H5lRXFZ4fFP4m51p39y75aDeaQY6qXcXTd1co8",
+          dlUrl: "https://cdn.linkdrop.io/dl/tt_7428194021_hd.mp4",
+          dlLabel: "Download MP4",
+          hasAudio: true,
+          json: {
+            status: "ok",
+            platform: "tiktok",
+            media_type: "video",
+            watermark: false,
+            download_url: "https://cdn.linkdrop.io/dl/tt_7428194021_hd.mp4",
+            music_url: "https://cdn.linkdrop.io/dl/tt_7428194021_audio.mp3",
+            format: "mp4"
+          }
+        },
+        instagram: {
+          url: "https://www.instagram.com/reel/C8x9kL2p/",
+          badge: "Instagram · Reel & Carousel",
+          format: "1080×1350 MP4 / JPG",
+          title: "Coastal Terrace Architecture",
+          meta: "Posts, reels, carousels, stories, and highlights in download_url.",
+          thumb: "https://lh3.googleusercontent.com/aida/ALJJyrBbojrEQIpyaQI5JgM0pbSV093XXiFpHtmF9eCkj-uW9CVESLtxvSfqFoDyUtUqyn_W_mV1ZQlpiL7o1qhioOlZcxxw-GMgyPKhQtzDSdpbnRzIm6DdP_TYL7P9kuQYueTzfUgl2SACc4s-r0ebfAjCmnkWdiXB2QfSV5wW5_aMer132kv1BW44XVztzQVV5M67ell0kFHZxG7hBDQP7GPYa5GwR1F4ng84CnTWMZQD9bbOqwGrTw",
+          dlUrl: "https://cdn.linkdrop.io/dl/ig_C8x9kL2p.mp4",
+          dlLabel: "Download Reel",
+          hasAudio: false,
+          json: {
+            status: "ok",
+            platform: "instagram",
+            media_type: "reel",
+            download_url: "https://cdn.linkdrop.io/dl/ig_C8x9kL2p.mp4",
+            format: "mp4"
+          }
+        },
+        facebook: {
+          url: "https://fb.watch/r9Kp2mQx1/",
+          badge: "Facebook · fb.watch",
+          format: "1080p MP4",
+          title: "Espresso Extraction Slow-Mo",
+          meta: "Supports Facebook videos, reels, and fb.watch short links.",
+          thumb: "https://lh3.googleusercontent.com/aida/ALJJyrC_E09SEnki270J_zAtkDuR0TUeKD-v5oArzzK_LWMGjY_t1Ie702THIxZVZD4AqCrjiMasm4V0moaLh_LJnhbc1ZhjkdVKI313pmPrYEt3pPszQ1y1VEupkpyrgGPU_GSRXsaOJ7MQYCDCXztYHocvlExvrH7lP76FHRYhmne-W7vJo5Wupt3JCRBNyxhOel21SROIggAH-H5lRXFZ4fFP4m51p39y75aDeaQY6qXcXTd1co8",
+          dlUrl: "https://cdn.linkdrop.io/dl/fb_r9Kp2mQx1.mp4",
+          dlLabel: "Download MP4",
+          hasAudio: false,
+          json: {
+            status: "ok",
+            platform: "facebook",
+            media_type: "video",
+            download_url: "https://cdn.linkdrop.io/dl/fb_r9Kp2mQx1.mp4",
+            format: "mp4"
+          }
+        },
+        x: {
+          url: "https://x.com/archstudio/status/1849201948",
+          badge: "X (Twitter) · Photo & GIF",
+          format: "2048×1536 JPG",
+          title: "Sunlit Minimalist Terrace",
+          meta: "Extracts X (Twitter) videos, animated GIFs, and high-res photos.",
+          thumb: "https://lh3.googleusercontent.com/aida/ALJJyrBbojrEQIpyaQI5JgM0pbSV093XXiFpHtmF9eCkj-uW9CVESLtxvSfqFoDyUtUqyn_W_mV1ZQlpiL7o1qhioOlZcxxw-GMgyPKhQtzDSdpbnRzIm6DdP_TYL7P9kuQYueTzfUgl2SACc4s-r0ebfAjCmnkWdiXB2QfSV5wW5_aMer132kv1BW44XVztzQVV5M67ell0kFHZxG7hBDQP7GPYa5GwR1F4ng84CnTWMZQD9bbOqwGrTw",
+          dlUrl: "https://cdn.linkdrop.io/dl/x_1849201948.jpg",
+          dlLabel: "Download Photo",
+          hasAudio: false,
+          json: {
+            status: "ok",
+            platform: "x",
+            media_type: "photo",
+            download_url: "https://cdn.linkdrop.io/dl/x_1849201948.jpg",
+            format: "jpg"
+          }
+        },
+        pinterest: {
+          url: "https://pin.it/4kL9mN2p",
+          badge: "Pinterest · pin.it",
+          format: "1200×900 JPG",
+          title: "Ceramic Planters & Cobalt Palette",
+          meta: "Supports standard pins, video and idea pins, and pin.it links.",
+          thumb: "https://lh3.googleusercontent.com/aida/ALJJyrBbojrEQIpyaQI5JgM0pbSV093XXiFpHtmF9eCkj-uW9CVESLtxvSfqFoDyUtUqyn_W_mV1ZQlpiL7o1qhioOlZcxxw-GMgyPKhQtzDSdpbnRzIm6DdP_TYL7P9kuQYueTzfUgl2SACc4s-r0ebfAjCmnkWdiXB2QfSV5wW5_aMer132kv1BW44XVztzQVV5M67ell0kFHZxG7hBDQP7GPYa5GwR1F4ng84CnTWMZQD9bbOqwGrTw",
+          dlUrl: "https://cdn.linkdrop.io/dl/pin_4kL9mN2p.jpg",
+          dlLabel: "Download Pin",
+          hasAudio: false,
+          json: {
+            status: "ok",
+            platform: "pinterest",
+            media_type: "pin",
+            download_url: "https://cdn.linkdrop.io/dl/pin_4kL9mN2p.jpg",
+            format: "jpg"
+          }
+        },
+        rutube: {
+          url: "https://rutube.ru/video/a8c4e19b201/",
+          badge: "RuTube · HLS Stream",
+          format: "HLS .m3u8",
+          title: "Studio Lighting Breakdown",
+          meta: "Returns HLS .m3u8 playlist URL directly in download_url, not MP4.",
+          thumb: "https://lh3.googleusercontent.com/aida/ALJJyrC_E09SEnki270J_zAtkDuR0TUeKD-v5oArzzK_LWMGjY_t1Ie702THIxZVZD4AqCrjiMasm4V0moaLh_LJnhbc1ZhjkdVKI313pmPrYEt3pPszQ1y1VEupkpyrgGPU_GSRXsaOJ7MQYCDCXztYHocvlExvrH7lP76FHRYhmne-W7vJo5Wupt3JCRBNyxhOel21SROIggAH-H5lRXFZ4fFP4m51p39y75aDeaQY6qXcXTd1co8",
+          dlUrl: "https://cdn.linkdrop.io/dl/rt_a8c4e19b201/master.m3u8",
+          dlLabel: "Copy .m3u8 URL",
+          hasAudio: false,
+          json: {
+            status: "ok",
+            platform: "rutube",
+            media_type: "hls_playlist",
+            download_url: "https://cdn.linkdrop.io/dl/rt_a8c4e19b201/master.m3u8",
+            format: "m3u8"
+          }
+        },
+        likee: {
+          url: "https://l.likee.video/v/K9mP2x",
+          badge: "Likee · /v/CODE",
+          format: "720×1280 MP4",
+          title: "Cafe Pour Short Clip",
+          meta: "Resolves Likee share links /v/CODE to direct MP4 download_url.",
+          thumb: "https://lh3.googleusercontent.com/aida/ALJJyrC_E09SEnki270J_zAtkDuR0TUeKD-v5oArzzK_LWMGjY_t1Ie702THIxZVZD4AqCrjiMasm4V0moaLh_LJnhbc1ZhjkdVKI313pmPrYEt3pPszQ1y1VEupkpyrgGPU_GSRXsaOJ7MQYCDCXztYHocvlExvrH7lP76FHRYhmne-W7vJo5Wupt3JCRBNyxhOel21SROIggAH-H5lRXFZ4fFP4m51p39y75aDeaQY6qXcXTd1co8",
+          dlUrl: "https://cdn.linkdrop.io/dl/lk_K9mP2x.mp4",
+          dlLabel: "Download MP4",
+          hasAudio: false,
+          json: {
+            status: "ok",
+            platform: "likee",
+            media_type: "video",
+            download_url: "https://cdn.linkdrop.io/dl/lk_K9mP2x.mp4",
+            format: "mp4"
+          }
+        }
+      };
+
+      var htmlEl = document.documentElement;
+      var themeBtn = document.getElementById("theme-toggle");
+      var themeIcon = document.getElementById("theme-icon");
+      var themeLabel = document.getElementById("theme-label");
+
+      function applyTheme(isDark) {
+        if (isDark) {
+          htmlEl.classList.add("dark");
+          themeIcon.textContent = "light_mode";
+          themeLabel.textContent = "Light";
+          themeBtn.setAttribute("aria-label", "Switch to light theme");
+        } else {
+          htmlEl.classList.remove("dark");
+          themeIcon.textContent = "dark_mode";
+          themeLabel.textContent = "Dark";
+          themeBtn.setAttribute("aria-label", "Switch to dark theme");
+        }
+        try { localStorage.setItem("linkdrop-theme", isDark ? "dark" : "light"); } catch (e) {}
+      }
+
+      try {
+        if (localStorage.getItem("linkdrop-theme") === "dark") {
+          applyTheme(true);
+        }
+      } catch (e) {}
+
+      themeBtn.addEventListener("click", function () {
+        applyTheme(!htmlEl.classList.contains("dark"));
+      });
+
+      var tabMedia = document.getElementById("tab-media");
+      var tabJson = document.getElementById("tab-json");
+      var panelMedia = document.getElementById("panel-media");
+      var panelJson = document.getElementById("panel-json");
+
+      function selectTab(showJson) {
+        tabMedia.setAttribute("aria-selected", String(!showJson));
+        tabJson.setAttribute("aria-selected", String(showJson));
+        tabMedia.tabIndex = showJson ? -1 : 0;
+        tabJson.tabIndex = showJson ? 0 : -1;
+        panelMedia.hidden = showJson;
+        panelJson.hidden = !showJson;
+
+        var activeClasses = ["bg-light-primary", "dark:bg-dark-primary", "text-light-on-primary", "dark:text-dark-on-primary"];
+        var idleClasses = ["text-light-on-surface-variant", "dark:text-dark-on-surface-variant"];
+        activeClasses.forEach(function (c) {
+          tabMedia.classList.toggle(c, !showJson);
+          tabJson.classList.toggle(c, showJson);
+        });
+        idleClasses.forEach(function (c) {
+          tabMedia.classList.toggle(c, showJson);
+          tabJson.classList.toggle(c, !showJson);
+        });
+      }
+
+      tabMedia.addEventListener("click", function () { selectTab(false); });
+      tabJson.addEventListener("click", function () { selectTab(true); });
+
+      var urlInput = document.getElementById("media-url-input");
+      var badgeEl = document.getElementById("preview-platform-badge");
+      var formatEl = document.getElementById("preview-format-badge");
+      var thumbEl = document.getElementById("preview-thumb");
+      var titleEl = document.getElementById("preview-title");
+      var metaEl = document.getElementById("preview-meta");
+      var urlEl = document.getElementById("preview-url");
+      var jsonEl = document.getElementById("json-output");
+      var dlLabelEl = document.getElementById("primary-dl-label");
+      var audioBtn = document.getElementById("audio-dl-btn");
+
+      function loadSample(key) {
+        var s = samples[key] || samples.tiktok;
+        urlInput.value = s.url;
+        badgeEl.textContent = s.badge;
+        formatEl.textContent = s.format;
+        thumbEl.src = s.thumb;
+        titleEl.textContent = s.title;
+        metaEl.textContent = s.meta;
+        urlEl.textContent = s.dlUrl;
+        dlLabelEl.textContent = s.dlLabel;
+        audioBtn.hidden = !s.hasAudio;
+        jsonEl.textContent = JSON.stringify(s.json, null, 2);
+
+        document.querySelectorAll(".sample-pill").forEach(function (btn) {
+          var isSelected = btn.getAttribute("data-sample") === key;
+          if (btn.closest("#extractor-form")) {
+            btn.classList.toggle("bg-light-primary", isSelected);
+            btn.classList.toggle("dark:bg-dark-primary", isSelected);
+            btn.classList.toggle("text-light-on-primary", isSelected);
+            btn.classList.toggle("dark:text-dark-on-primary", isSelected);
+            btn.classList.toggle("border", !isSelected);
+            btn.classList.toggle("bg-light-surface-container-low", !isSelected);
+            btn.classList.toggle("dark:bg-dark-surface-container-high", !isSelected);
+            btn.classList.toggle("text-light-on-surface", !isSelected);
+            btn.classList.toggle("dark:text-dark-on-surface", !isSelected);
+          }
+        });
+      }
+
+      document.querySelectorAll(".sample-pill").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          loadSample(btn.getAttribute("data-sample"));
+        });
+      });
+
+      document.getElementById("extractor-form").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var v = (urlInput.value || "").toLowerCase();
+        if (v.indexOf("instagram") !== -1) loadSample("instagram");
+        else if (v.indexOf("facebook") !== -1 || v.indexOf("fb.watch") !== -1) loadSample("facebook");
+        else if (v.indexOf("twitter") !== -1 || v.indexOf("x.com") !== -1) loadSample("x");
+        else if (v.indexOf("pinterest") !== -1 || v.indexOf("pin.it") !== -1) loadSample("pinterest");
+        else if (v.indexOf("rutube") !== -1) loadSample("rutube");
+        else if (v.indexOf("likee") !== -1 || v.indexOf("/v/") !== -1) loadSample("likee");
+        else loadSample("tiktok");
+      });
+
+      var copyBtn = document.getElementById("copy-json-btn");
+      var copyLabel = document.getElementById("copy-json-label");
+      copyBtn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(jsonEl.textContent).catch(function () {});
+        }
+        copyLabel.textContent = "Copied!";
+        setTimeout(function () { copyLabel.textContent = "Copy JSON"; }, 1500);
+      });
+    })();
+  </script>
+
+
+</body></html>

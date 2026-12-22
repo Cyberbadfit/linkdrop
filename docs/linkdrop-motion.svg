@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title description">
+  <title id="title">LinkDrop social media downloader</title>
+  <desc id="description">A glowing blue link turns into a download arrow, with animated accent lines.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071328"/>
+      <stop offset="1" stop-color="#121b3c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54d8ff">
+        <animate attributeName="stop-color" values="#54d8ff;#a5b4ff;#54d8ff" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#8b8cff">
+        <animate attributeName="stop-color" values="#8b8cff;#54d8ff;#8b8cff" dur="5s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="330" rx="28" fill="url(#background)"/>
+  <circle cx="1050" cy="70" r="130" fill="#3c63ff" opacity=".08"/>
+  <circle cx="930" cy="310" r="160" fill="#36cfff" opacity=".06"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="3" opacity=".24">
+    <path d="M40 246 C240 120 390 300 570 175 S900 45 1160 170" stroke-dasharray="12 16">
+      <animate attributeName="stroke-dashoffset" from="0" to="-112" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M45 277 C250 160 410 325 610 203 S945 80 1160 205" stroke-dasharray="5 18">
+      <animate attributeName="stroke-dashoffset" from="0" to="-92" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g transform="translate(74 83)" filter="url(#glow)">
+    <rect width="164" height="164" rx="38" fill="#0f2e69" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M82 38v76m-28-26 28 28 28-28M51 126h62" fill="none" stroke="url(#accent)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 5;0 0" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="282" y="150" fill="#f7f9ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="72" font-weight="750" letter-spacing="-3">LinkDrop</text>
+  <text x="286" y="201" fill="#a9b7d5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="500">SOCIAL MEDIA · ONE CLEAN DOWNLOAD FLOW</text>
+  <rect x="286" y="235" width="224" height="4" rx="2" fill="url(#accent)"/>
+  <text x="286" y="280" fill="#d5e0f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Paste a public link. Preview the result. Save your media.</text>
+  <g transform="translate(900 105)" fill="none" stroke="url(#accent)" stroke-width="3" opacity=".8">
+    <rect x="0" y="0" width="218" height="124" rx="18" fill="#0b1730"/>
+    <path d="M30 34h96M30 56h150M30 78h120" stroke-linecap="round" opacity=".55"/>
+    <circle cx="178" cy="96" r="22" fill="#142e61"/>
+    <path d="M178 83v25m-9-8 9 9 9-9" stroke-linecap="round" stroke-linejoin="round">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>

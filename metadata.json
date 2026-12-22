@@ -1,0 +1,6 @@
+{
+  "name": "LinkDrop — Social Media Downloader",
+  "description": "Send a public Instagram, TikTok, Facebook, X (Twitter), Pinterest, RuTube, or Likee link and get direct download links in one unified JSON shape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
