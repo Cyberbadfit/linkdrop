@@ -1,7 +1,7 @@
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { readDownloadToken } from '../../lib/download-token';
+import { readDownloadToken } from '../../lib/download-token.js';
 
 interface DownloadRequest extends IncomingMessage {
   query: { token?: string | string[] };

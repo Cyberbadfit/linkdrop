@@ -1,6 +1,6 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { detectPlatform, type ApiResolvedMedia } from '../src/data/platforms';
-import { createDownloadToken } from '../lib/download-token';
+import { detectPlatform, type ApiResolvedMedia } from '../src/data/platforms.js';
+import { createDownloadToken } from '../lib/download-token.js';
 
 interface ResolveRequest extends IncomingMessage {
   body?: unknown;

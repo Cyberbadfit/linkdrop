@@ -8,6 +8,8 @@
 
 Resolve public Instagram, TikTok, Facebook, X, Pinterest, RuTube, and Likee links with one clean interface.
 
+**Live website:** [linkdrop-livid.vercel.app](https://linkdrop-livid.vercel.app/)
+
 <br />
 
 ![React](https://img.shields.io/badge/React-19-149eca?style=for-the-badge&logo=react&logoColor=white)
