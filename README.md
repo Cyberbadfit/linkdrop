@@ -44,7 +44,7 @@ Built by **CYBERBADFIT**. Connect with the developer on [GitHub](https://github.
 ### Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/linkdrop.git
+git clone https://github.com/Cyberbadfit/linkdrop.git
 cd linkdrop
 npm install
 ```
@@ -90,7 +90,7 @@ The UI preserves the provider response fields, including `download_url`, optiona
 ```json
 {
   "ok": true,
-  "id": "DRsmm9UjKfH",
+  "id": "Cyberbadfit",
   "source": "instagram.com",
   "type": "video",
   "download_url": "https://…",
